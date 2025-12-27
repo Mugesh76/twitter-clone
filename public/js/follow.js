@@ -2,7 +2,7 @@ let followForms = document.querySelectorAll('.followForm');
 const followBtn = document.querySelectorAll('.follow-btn');
 const username = document.querySelector('#username');
 
-let url = 'http://localhost:8888/insta/';
+let url = 'http://localhost:8000/';
 
 followBtn.forEach((btn) => {
   if(btn.classList.contains('following')) {

@@ -18,7 +18,16 @@ class Database {
 
   public function __construct() {
     // Set DSN
-    $dsn = 'mysql:host=' . $this->host . ';dbname=' . $this->dbname;
+    // Detect if we are using SQLite (based on if DB_HOST is empty or it ends in .db)
+    // For this environment, we know we set DB_NAME to the full path of .db file in config.php
+
+    if (strpos($this->dbname, '.db') !== false) {
+        $dsn = 'sqlite:' . $this->dbname;
+        $this->user = null; // SQLite doesn't use user/pass in this context usually
+        $this->pass = null;
+    } else {
+        $dsn = 'mysql:host=' . $this->host . ';dbname=' . $this->dbname;
+    }
   
     $options = [
       PDO::ATTR_PERSISTENT => true,

@@ -1,4 +1,4 @@
-const url = 'http://localhost:8888/insta/';
+const url = 'http://localhost:8000/';
 
 const followBtn = document.querySelectorAll('#followBtn');
 const collection = document.querySelector('.collection');

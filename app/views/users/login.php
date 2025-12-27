@@ -6,10 +6,10 @@
     <div class="row">
       <div class="col s12 m12 p-0">
           <div class="card">
-            <div class="card-content" style=" background: url('../public/img/twitter.png') center no-repeat;">
+            <div class="card-content" style=" background: url('<?php echo url_for('img/twitter.png'); ?>') center no-repeat;">
               <div class="row">
                 <div class="col l5 m7 s12 offset-l1 offset-m1" >
-                  <h1 class="card-title mt-0">Log in to Instagram</h1>
+                  <h1 class="card-title mt-0">Log in to Twitter</h1>
                   <?php if(isset($_SESSION['message'])): ?> 
                   <p class="error"><?php echo get_and_clear_message(); ?></p>
                   <?php endif; ?>
@@ -36,7 +36,7 @@
             <div class="card-action">
               <div class="row mt-0 mb-0">
                 <div class="col l5 m7 s12 offset-l1 offset-m1">
-                  <p>Need a Instagram? <a href="<?php echo url_for('users/signup'); ?>" class="color-twitter">Sign Up</a></p>
+                  <p>New to Twitter? <a href="<?php echo url_for('users/signup'); ?>" class="color-twitter">Sign Up</a></p>
                 </div>
               </div>
             </div>
