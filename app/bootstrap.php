@@ -3,8 +3,8 @@
 require_once 'config/config.php';
 // Load Helpers
 require_once 'helpers/functions.php';
-require_once 'helpers/auth.php';
-require_once 'helpers/validation.php';
+require_once 'helpers/Auth.php';
+require_once 'helpers/Validation.php';
 require_once 'helpers/sentimental/autoload.php';
 // Autoload Core Libraries
 spl_autoload_register(function($className) {

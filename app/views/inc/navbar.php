@@ -19,7 +19,7 @@
       <ul class="right hide-on-med-and-down">
         <li>
           <div class="input-field">
-            <input id="search" name="user" type="text" placeholder="Search Instagram">
+            <input id="search" name="user" type="text" placeholder="Search Twitter">
           </div>
         </li>
         <li>
@@ -40,6 +40,7 @@
   </ul>
 </nav>
 
+<?php if(Auth::isLoggedIn()): ?>
 <ul id="slide-out" class="sidenav">
     <li><div class="user-view bg-twitter">
       <div class="background">
@@ -59,3 +60,9 @@
     <li><div class="divider"></div></li>
     <li><a class="waves-effect" href="<?php echo url_for('users/logout'); ?>">Logout</a></li>
   </ul>
+<?php else: ?>
+  <ul id="slide-out" class="sidenav">
+    <li><a href="<?php echo url_for('users/login'); ?>">Login</a></li>
+    <li><a href="<?php echo url_for('users/signup'); ?>">Sign Up</a></li>
+  </ul>
+<?php endif; ?>

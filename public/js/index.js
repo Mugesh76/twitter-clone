@@ -2,7 +2,7 @@ $(document).ready(function() {
   $('textarea').characterCounter();
 });
 
-let url = 'http://localhost/insta/';
+let url = 'http://localhost:8000/';
 
 const tweetBodyInput = document.querySelector('#tweet-body');
 const postTweetBtn = document.querySelector('#postTweetBtn');
